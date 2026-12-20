@@ -22,7 +22,7 @@ Gosto de construir coisas, tanto com código quanto com hardware, e de entender 
 Meu próprio agente de testes de qualidade, escrito em **Python**, com uma capivara de mascote. A ideia é que ele explore e teste aplicações de forma autônoma. Estou na fase de colocá-lo para rodar, testando em um laboratório local e em um site real de equipe.
 `Python` `agentes de IA` `QA`
 
-### 🤟 LibraIA: app de comunicação em Libras *(concluído ✅)*
+### 🤟 LibraIA: app de comunicação em Libras
 App desktop em Python para comunicação **bidirecional** em Libras. O time finalizou a ideia, desenvolveu o **protótipo** e fez a **apresentação** do projeto.
 - **Fala → Libras:** reconhece a fala com Whisper e mostra os sinais correspondentes, soletrando quando a palavra não está no dicionário.
 - **Gesto → texto:** reconhecimento de sinais com MediaPipe Hand Landmarker.
